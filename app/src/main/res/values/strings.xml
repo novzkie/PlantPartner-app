@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">PlantPartner</string>
+    <string name="tagline_ph">Healthy plants, happy harvests.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Home Screen -->
+    <string name="home_hero_badge">YOUR POCKET PLANT EXPERT</string>
+    <string name="home_hero_title">Check your crops\nin seconds</string>
+    <string name="home_hero_subtitle">Spot pests, diseases, nutrient gaps, or overwatering with instant leaf and stem analysis.</string>
+    <string name="btn_scan_plant">Scan Plant</string>
+    <string name="btn_choose_gallery">Upload</string>
+    <string name="upload_sheet_title">Upload a plant picture</string>
+    <string name="upload_option_gallery">Photo Gallery</string>
+    <string name="upload_option_gallery_desc">Pick from camera roll or saved photos</string>
+    <string name="upload_option_files">Files &amp; Downloads</string>
+    <string name="upload_option_files_desc">Choose JPG or PNG from Downloads or device files</string>
+    <string name="home_recent_scans">Recent Scans</string>
+    <string name="home_view_all">See all</string>
+    <string name="home_empty_title">Every healthy harvest starts with a scan.</string>
+    <string name="home_empty_subtitle">Your plant checkups will appear here. Let\'s get to know your first plant.</string>
+    <string name="cd_hero_garden">Philippine vegetable harvest of tomatoes, eggplant, bitter gourd, and rice field</string>
+    <string name="cd_empty_plant">Potted calamansi plant with magnifying glass illustration</string>
+
+    <!-- Scanner Screen -->
+    <string name="scanner_title">Scan your plant</string>
+    <string name="scanner_guide_hint">Center the affected leaf, stem, or pest inside the frame</string>
+    <string name="scanner_guide_subhint">Good light. Steady hands. Clear answers.</string>
+    <string name="scanner_capture">Take Photo</string>
+    <string name="scanner_gallery">Gallery</string>
+    <string name="scanner_flash_toggle">Toggle flash</string>
+    <string name="scanner_flip_camera">Switch camera</string>
+    <string name="scanner_permission_title">Camera access helps scan leaves live</string>
+    <string name="scanner_permission_body">Allow camera access to frame your plant directly, or pick an existing photo from your gallery.</string>
+    <string name="scanner_grant_camera">Enable Camera</string>
+    <string name="scanner_use_gallery">Pick from Gallery</string>
+    <string name="scanner_analyzing_title">Inspecting your plant…</string>
+    <string name="scanner_analyzing_subtitle">Looking for the little things\nthat make a big difference.</string>
+    <string name="scanner_tip_title">A tip while you wait</string>
+    <string name="scanner_tip_body">Check under leaves regularly. Small changes are easier to care for when caught early.</string>
+    <string name="scanner_loading_disclaimer">Visual guidance, not a laboratory diagnosis.</string>
+    <string name="scanner_error_title">Could not finish diagnosis</string>
+    <string name="scanner_retry">Try Again</string>
+    <string name="scanner_change_photo">Choose Another Photo</string>
+
+    <!-- Result Screen -->
+    <string name="result_title">Plant checkup</string>
+    <string name="result_confidence_label">%1$d%% confidence</string>
+    <string name="result_low_confidence_title">Not sure, consult your LGU/DA agriculturist</string>
+    <string name="result_low_confidence_body">Confidence is below 70%. Please bring a clear sample or this photo to your Municipal Agriculture Office (MAO) or Barangay Agricultural Technician before applying treatments.</string>
+    <string name="result_inconclusive_headline">Let\'s take a closer look.</string>
+    <string name="result_inconclusive_message">Walang klarong diagnosis. Kuha og mas klaro nga litrato o kumonsulta sa LGU/DA agriculturist.</string>
+    <string name="result_tab_organic">Organic</string>
+    <string name="result_tab_chemical">Chemical (DA/FPA)</string>
+    <string name="result_organic_header">Organic &amp; Cultural Remedy</string>
+    <string name="result_chemical_header">DA / FPA-Registered Products</string>
+    <string name="result_chemical_note">Always verify the FPA registration number on the label and follow the pre-harvest interval (PHI).</string>
+    <string name="result_safety_header">Safety &amp; Handling Notes</string>
+    <string name="result_recovery_header">How to Heal &amp; Care</string>
+    <string name="result_followup_header">Helpful Check</string>
+    <string name="result_scan_another">Scan Another Plant</string>
+    <string name="result_saved_badge">Saved to History</string>
+    <string name="result_delete_scan">Delete scan</string>
+
+    <!-- Status Labels -->
+    <string name="status_healthy">Healthy</string>
+    <string name="status_nutrient_deficiency">Nutrient Deficiency</string>
+    <string name="status_overwatered">Overwatered</string>
+    <string name="status_pest">Pest</string>
+    <string name="status_disease">Disease</string>
+    <string name="status_weed">Harmful Weed (Sagbot)</string>
+    <string name="status_inconclusive">Inconclusive</string>
+    <string name="status_inconclusive_hint">Need a clearer photo</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Scan History</string>
+    <string name="history_subtitle_populated">A little care, a greener tomorrow.</string>
+    <string name="history_subtitle_empty">Your growing journey starts here.</string>
+    <string name="history_count_one">%1$d scan</string>
+    <string name="history_count_many">%1$d scans</string>
+    <string name="history_sort_newest">Newest first</string>
+    <string name="history_empty_title">Every healthy harvest\nstarts with a scan.</string>
+    <string name="history_empty_subtitle">Your plant checkups will appear here.\nLet\'s get to know your first plant.</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_delete_confirm_title">Remove this scan?</string>
+    <string name="history_delete_confirm_body">This removes the diagnosis and saved photo from your device history.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Language Selector -->
+    <string name="language_label">Result Language</string>
+    <string name="language_translating">Updating result language…</string>
+
+    <!-- Dosage Calculator -->
+    <string name="calc_title">Mix &amp; Dosage Calculator</string>
+    <string name="calc_subtitle">Example only · use your product\'s label</string>
+    <string name="calc_mode_area">Area (sqm)</string>
+    <string name="calc_mode_plants">No. of plants</string>
+    <string name="calc_area_input">Garden / farm area (sqm)</string>
+    <string name="calc_plants_input">Number of plants</string>
+    <string name="calc_water_mix_input">Water to mix</string>
+    <string name="calc_plant_size_label">Plant size (water per plant)</string>
+    <string name="calc_dose_amount">Label dose</string>
+    <string name="calc_tank_liters">Per water</string>
+    <string name="calc_unit_tbsp">tbsp</string>
+    <string name="calc_unit_ml">mL</string>
+    <string name="calc_unit_g">g</string>
+    <string name="calc_result_title">Recommended Mix</string>
+    <string name="calc_warning_label">Follow the product label and consult your LGU/DA agriculturist.</string>
+
+    <!-- Agrivet Locator -->
+    <string name="btn_find_agrivet">Find Agrivet nearby</string>
+    <string name="agrivet_open_error">Could not open Maps on this device.</string>
+</resources>

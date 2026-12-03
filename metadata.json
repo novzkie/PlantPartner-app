@@ -1,0 +1,6 @@
+{
+  "name": "PlantPartner",
+  "description": "AI plant health, pest, and disease diagnostic assistant for Filipino home gardeners and farmers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
